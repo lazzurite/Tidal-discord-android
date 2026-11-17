@@ -1,17 +1,19 @@
 # TIDAL & HiBy Music — Discord Rich Presence for Android
 
-Полноценный клиент Discord Rich Presence для Android, синхронизирующий статус воспроизведения из **TIDAL** и **HiBy Music** (включая режим Bit-Perfect).
+A full-featured Discord Rich Presence client for Android that syncs playback status from **TIDAL** and **HiBy Music** (including Bit-Perfect mode).
 
-## Возможности
-- 🎵 Поддержка плееров **TIDAL** и **HiBy Music**.
-- 🖼️ Автоматический поиск и отображение обложек треков (iTunes Search API + Discord Proxy).
-- ⏱️ Интерактивный ползунок времени трека.
-- ⏸️ Корректное отображение статуса паузы без сброса карточки.
-- 🔗 Кнопка быстрого поиска трека на YouTube.
-- 🚀 Сетевое ядро на **Go (Golang)** через WebSocket Gateway v10, скомпилированное через `gomobile`.
+## Features
+- 🎵 Support for **TIDAL** and **HiBy Music** players.
+- 🖼️ Automatic track cover art fetching and display (iTunes Search API + Discord Proxy).
+- ⏱️ Live track progress bar.
+- ⏸️ Accurate paused status display without resetting the Rich Presence card.
+- 🔗 Quick-search button to find the track on YouTube.
+- 🚀 Networking core written in **Go (Golang)** using WebSocket Gateway v10, compiled via `gomobile`.
 
-## Установка
-1. Скачайте свежий `.apk` со страницы [Releases](../../releases).
-2. Установите приложение на телефон.
-3. Выдайте разрешение **Доступ к уведомлениям** (на Android 13/14+ предварительно включите «Разрешить ограниченные настройки» в свойствах приложения).
-4. Вставьте ваш Discord Token и нажмите **Сохранить и подключить**.
+## Installation
+1. Download TidalDiscord-v1.3..apk below.
+2. Grant Notification Access in Android settings.
+3. Open and log into Discord in your browser on tour PC.
+4. Press F12 to open developer options. Navigate to **Network** and set filter **api** here.
+Choose any connection, for example **Science** . In **Headers** find **Request headers** and copy **Authorization** token.
+5.Paste your Discord Token and tap Save & Connect
