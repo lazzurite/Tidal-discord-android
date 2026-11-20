@@ -16,4 +16,4 @@ A full-featured Discord Rich Presence client for Android that syncs playback sta
 3. Open and log into Discord in your browser on tour PC.
 4. Press F12 to open developer options. Navigate to **Network** and set filter **api** here.
 Choose any connection, for example **Science** . In **Headers** find **Request headers** and copy **Authorization** token.
-5.Paste your Discord Token and tap Save & Connect
+5. Paste your Discord Token and tap Save & Connect
