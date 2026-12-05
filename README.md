@@ -18,5 +18,6 @@ A full-featured Discord Rich Presence client for Android that syncs playback sta
 Choose any connection, for example **Science** . In **Headers** find **Request headers** and copy **Authorization** token.
 5. Paste your Discord Token and tap Save & Connect
    
-## Additional 
-*Developed using AI-assisted prototyping (LLMs) for rapid initial scaffolding, followed by manual debugging, API integration, and cross-platform release packaging.*
+### Development Notes
+This project was built as an experimental bridge between Go (`gomobile`) and native Android APIs. While the native Kotlin components (such as notification listener services) were generated with the help of AI tools, my work focused on designing the architecture, wiring the Go-to-Android bridge, troubleshooting background network/battery restrictions on real devices, and managing the build and release pipeline.
+
